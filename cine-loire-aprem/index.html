@@ -31,39 +31,39 @@
       <h2>Le film de la semaine : Les Pieds dans la Loire</h2>
       <p>Publié le <time datetime="2026-12-01">1er décembre 2026</time></p>
       <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.</p>
-      <a class="reservation" href="#reservation">Réserver ma place</a>
+      <a class="bouton" href="#reservation">Réserver ma place</a>
     </div>
 
-    <div class="partie">
+    <section class="partie">
       <h2>À l'affiche</h2>
-      <div>
-        <div class="pieds-loire card">
+      <div class="grille">
+        <article class="carte">
           <img src="img/pieds-loire.jpg" alt="Affiche du film Les Pieds dans la Loire">
           <h3>Les Pieds dans la Loire</h3>
           <p>Comédie · 1h38</p>
           <span class="bagde">14h00</span>
           <span class="bagde">20h45</span>
-        </div>
-        <div class="card">
+        </article>
+        <article class="carte">
           <img src="img/robot.jpg" alt="Affiche du film Le Robot qui voulait dormir">
           <h3>Le Robot qui voulait dormir</h3>
           <p>Animation · 1h22</p>
           <span class="bagde">10h30</span>
           <span class="bagde">16h30</span>
-        </div>
-        <div class="card">
+        </article>
+        <article class="carte">
           <img src="img/nuit-noire.jpg" alt="Affiche du film Nuit noire sur le pont George-V">
           <h3>Nuit noire sur le pont George-V</h3>
           <p>Thriller · 1h54</p>
           <span class="bagde">18h15</span>
           <span class="bagde">22h00</span>
-        </div>
+        </article>
       </div>
-    </div>
+    </section>
 
-    <div class="partie">
+    <section class="partie">
       <h2>Tarifs</h2>
-      <div class="table">
+      <table class="table">
         <caption>Prix d'une place, toutes séances</caption>
         <thead>
           <tr>
@@ -90,11 +90,11 @@
           </tr>
         </tbody>
       </table>
-    </div>
+    </section>
 
-    <div class="partie">
+    <section class="partie">
       <h2>Réserver</h2>
-      <div class="form" action="/reserver" method="post">
+      <form class="form" action="/reserver" method="post">
         <label for="nom">Nom</label>
         <input type="text" id="nom" name="nom" required>
 
