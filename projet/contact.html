@@ -1,19 +1,51 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <link rel="stylesheet" href="projet.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MadaBurger</title>
 </head>
 <body>
-    
-<h1>Nous contacter</h1>
-<ul>
-    <li>Adresse : 123 Rue des Cailloux, 75000 Paris</li>
-    <li>Téléphone : 06 96 02 87 75</li>
-    <li>Email : pierregabrielmaire@gmail.com</li>
-</ul>
-<br>
-<a href="index.html">Retour à l'accueil</a>    
+        <header>
+        <img src= "images/logo2.png" alt="MadaBurger" width="100" height="100">        
+        <h1>MadaBurger </h1>
+     <nav>
+        <ul>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Avis des utilisateurs.html">Avis des utilisateurs</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>   
+ <section class="partie">
+      <h2>Réserver</h2>
+      <form class="form" action="/reserver" method="post">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required><br>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required><br>
+
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places" min="1" max="10" value="1"><br
+
+        <label for="message">Un message ?</label>
+        <textarea id="message" name="message" rows="3"></textarea><br>
+
+        <p>
+          <input type="checkbox" id="lettre" name="lettre">
+          <label for="lettre">Recevoir le programme</label>
+        </p>
+
+        <button type="submit">Réserver</button>
+      </form>
+    </section>
+</main>   
 </body>
 </html>
