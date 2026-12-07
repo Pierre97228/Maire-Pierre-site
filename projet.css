@@ -9,6 +9,7 @@
   --vert: #00FF00;
   --rayon: 14px;
 }
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -35,16 +36,28 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
-.Menus {  
+#menus {  
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   margin-top: 40px;
 }
 .bloc {
   background-color: var(--cyan);
+  display: flex;
+  justify-content: space-between;
   padding: 16px;
   border-radius: 16px;
   border-left: 6px solid #ffffff;
 }
+.menu {
+  padding: 0px 10px;
+  margin: 0px  10px;
+  background-color: blue;
+  color: #ffffff;
+  border-radius: 20px;
+}
 
+.bloc img{
+  border-radius: 20px;
+}
