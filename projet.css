@@ -58,6 +58,17 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   border-radius: 20px;
 }
 
+.menu div{
+    position: absolute;
+    right: 20px;
+    top: 600px;
+    background-color: red;
+    border-radius: 25px;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 15px;
+}
+
 .bloc img{
   border-radius: 20px;
 }
