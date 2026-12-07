@@ -3,6 +3,18 @@ body {
     font-family: Arial, sans-serif;
     padding: 30px;
 }
+.boutons {
+    display: flex;
+    gap: 20px;
+}
+.btn1 {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
 /* 1. Aligner les boutons avec Flexbox et gap: 20px. */
 /* 2. Donner un style commun aux boutons. */
 /* 3. Reproduire les quatre styles du modèle. */
