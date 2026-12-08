@@ -50,13 +50,6 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   border-radius: 16px;
   border-left: 6px solid #ffffff;
 }
-.menu {
-  padding: 0px 10px;
-  margin: 0px  10px;
-  background-color: blue;
-  color: #ffffff;
-  border-radius: 20px;
-}
 
 .menu div{
     position: absolute;
@@ -72,3 +65,40 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
 .bloc img{
   border-radius: 20px;
 }
+
+ #burger {
+     background: #DDF849;
+     padding: 10px 15px;
+     border: none;
+     border-radius: 6px;
+     cursor: pointer;
+     display: none;
+ }
+
+@media (max-width: 767px) {
+     #burger {
+         display: block;
+     }
+
+     .entete {
+         flex-wrap: wrap;
+     }
+
+     .menu {
+         display: none;
+         width: 100%;
+         flex-direction: column;
+     }
+
+     .menu.ouverte {
+         display: flex;
+         margin-top: 16px;
+     }
+     #menus {  
+      grid-template-columns: repeat(1, 1fr);
+     }
+ }
+
+ main {
+     padding: 24px;
+ }
