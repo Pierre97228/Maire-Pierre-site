@@ -21,12 +21,66 @@
         </ul>
     </nav>
     </header>
-    <main>
-        <ul>
-            <li><strong>Quels sont vos horaires d'ouverture ?</strong></li>
-            <li><strong>Offrez-vous un service de livraison ?</strong></li>
-            <li><strong>Quelle est votre politique de remboursement ?</strong></li>
-        </ul>
+    <main class="faq">
+        <section class="faq-titre">
+            <h2>Questions <span>fréquentes</span></h2>
+            <p>Cliquez sur une question pour voir la réponse.</p>
+        </section>
+        <section class="faq-section" aria-labelledby="top-questions">
+            <h3 id="top-questions">Les plus posées</h3>
+
+            <details class="faq-item">
+                <summary><span class="faq-badge">Top 1</span> Quels sont vos horaires d'ouverture ?</summary>
+                <p>Nous sommes ouverts du mardi au samedi, de 11h00 à 22h00. Fermé le dimanche et le lundi.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary><span class="faq-badge">Top 2</span> Offrez-vous un service de livraison ?</summary>
+                <p>Oui, la livraison est disponible dans un rayon de 5 km. Pour commander, appelez-nous ou passez par la page <a href="contact.html">Contact</a>.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary><span class="faq-badge">Top 3</span> Quelle est votre politique de remboursement ?</summary>
+                <p>Si un problème survient avec votre commande, signalez-le-nous dans l'heure : nous la remplaçons ou nous la remboursons.</p>
+            </details>
+        </section>
+        <section class="faq-section" aria-labelledby="autres-questions">
+            <h3 id="autres-questions">Autres questions</h3>
+
+            <details class="faq-item">
+                <summary>Faut-il réserver une table ?</summary>
+                <p>La réservation est conseillée le week-end, depuis la page Réserver.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Avez-vous des options végétariennes ?</summary>
+                <p>Oui, consultez la page <a href="Menu.html">Menu</a>.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Quels moyens de paiement acceptez-vous ?</summary>
+                <p>Carte bancaire, espèces et titres-restaurant.</p>
+            </details>
+        </section>
+        <section class="faq-section" aria-labelledby="suggestion">
+            <h3 id="suggestion">Vous ne trouvez pas votre réponse ?</h3>
+
+            <form class="faq-form" id="form-suggestion" action="#" method="post">
+                <label for="question">Votre question</label>
+                <textarea id="question" name="question" rows="4" maxlength="300" required
+                          placeholder="Écrivez votre question ici..."></textarea>
+
+                <label for="email-faq">E-mail <small>(facultatif, pour recevoir la réponse)</small></label>
+                <input type="email" id="email-faq" name="email" autocomplete="email">
+
+                <button type="submit">Suggérer cette question</button>
+                <p class="faq-merci" id="merci" hidden>Merci ! Votre question a bien été prise en compte.</p>
+            </form>
+        </section>
     </main>
+    <footer>
+        <br>
+        <p>MadaBuger2026</p>
+    </footer>
 </body>
 </html>
