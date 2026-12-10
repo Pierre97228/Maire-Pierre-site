@@ -3,6 +3,10 @@
 
 <head>
     <link rel="stylesheet" href="projet.css">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+>
     <meta name="description" content="Le site incroyable  du Restaurant de Cailloux">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,7 +31,18 @@
     </header>
     <main>
     <p>Bienvenue sur le site de MadaBurger !</p>
-    <img src= "images/Burger2.png" alt="Burger" width="1300" height="500">
+    <h2 class="swiper-title">Nos menus tendance</h2>
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="images/Burger2.png" alt="Illustration 1"></div>
+            <div class="swiper-slide"><img src="images/burger poisson.png" alt="Illustration 2"></div>
+            <div class="swiper-slide"><img src="images/burger poulet.png" alt="Illustration 3"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <p>Nous sommes ravis de vous accueillir dans notre établissement où la gastronomie rencontre l'authenticité</p>
     <p>découvrez nos plats revisités façon antillaise.</p><br>
     <p>Voici notre recette exclusive :</p>

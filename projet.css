@@ -1,11 +1,11 @@
 :root {
-  --noir: #111111;
+  --noir: #FFF4DF;
   --violet: #4B00EB;
   --jaune: #DDF849;
-  --fond: #F4F4F6;
+  --fond: #073B43;
   --gris: #666666;
   --marron: #8B4513;
-  --cyan: #00FFFF;
+  --cyan: #0B6870;
   --vert: #00FF00;
   --rayon: 14px;
 }
@@ -114,3 +114,26 @@ img {
  main {
      padding: 24px;
  }
+
+ .swiper {
+    max-width: 800px;
+    --swiper-theme-color: #4B00EB;
+    border: 5px solid #F3B63F;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #073B43;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.swiper-title {
+    max-width: 800px;
+    margin: 24px auto 12px;
+    text-align: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
