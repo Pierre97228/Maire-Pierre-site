@@ -50,8 +50,7 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   border-radius: 16px;
   border-left: 6px solid #ffffff;
 }
-
-.menu div{
+.menu-details div {
     position: absolute;
     right: 20px;
     top: 600px;
@@ -94,7 +93,10 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
          display: flex;
          margin-top: 16px;
      }
-     #menus {  
+     .menu ul {
+         flex-direction: column;
+     }
+     #menus {       
       grid-template-columns: repeat(1, 1fr);
      }
  }
