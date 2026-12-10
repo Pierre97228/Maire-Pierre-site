@@ -49,16 +49,23 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   padding: 16px;
   border-radius: 16px;
   border-left: 6px solid #ffffff;
+  position: relative;
 }
-.menu-details div {
-    position: absolute;
-    right: 20px;
-    top: 600px;
-    background-color: red;
-    border-radius: 25px;
-    font-weight: bold;
-    padding: 10px;
-    font-size: 15px;
+.menu-details .exclu {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  margin: 0;
+  background-color: red;
+  border-radius: 25px;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 15px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .bloc img{
@@ -98,6 +105,9 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
      }
      #menus {       
       grid-template-columns: repeat(1, 1fr);
+     }
+     .bloc {
+      flex-direction: column;
      }
  }
 
