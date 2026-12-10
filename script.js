@@ -1,7 +1,8 @@
 const burger = document.querySelector("#burger")
 const menu = document.querySelector("#menu")
-burger.addEventListener("click", () => menu.classList.toggle("ouverte"));
-
+if (burger && menu) {
+  burger.addEventListener("click", () => menu.classList.toggle("ouverte"))
+}
 
 const swiper = new Swiper(".swiper", {
   effect: "fade",

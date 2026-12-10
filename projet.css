@@ -3,6 +3,7 @@
   --violet: #4B00EB;
   --jaune: #DDF849;
   --fond: #073B43;
+  --surface: #0B6870;
   --gris: #666666;
   --marron: #8B4513;
   --cyan: #0B6870;
@@ -30,7 +31,7 @@ nav a {
   display: block; padding: 6px 14px; border-radius: 999px;
   color: #fff; text-decoration: none; font-weight: 600;
 }
-nav a:hover { background: var(--jaune); color: var(--noir); }
+nav a:hover { background: var(--jaune); color: #073B43; }
 .grille {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -43,7 +44,7 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
   margin-top: 40px;
 }
 .bloc {
-  background-color: var(--cyan);
+  background-color: var(--surface);
   display: flex;
   justify-content: space-between;
   padding: 16px;
@@ -80,7 +81,7 @@ img {
      cursor: pointer;
      display: none;
  }
-
+ 
 @media (max-width: 767px) {
      #burger {
          display: block;
@@ -121,7 +122,7 @@ img {
     border: 5px solid #F3B63F;
     border-radius: 18px;
     overflow: hidden;
-    background: #073B43;
+    background: var(--fond);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
