@@ -1,7 +1,10 @@
 const burger = document.querySelector("#burger")
 const menu = document.querySelector("#menu")
 if (burger && menu) {
-  burger.addEventListener("click", () => menu.classList.toggle("ouverte"))
+  burger.addEventListener("click", () => {
+    const ouverte = menu.classList.toggle("ouverte")
+    burger.setAttribute("aria-expanded", String(ouverte))
+  })
 }
 
 const swiper = new Swiper(".swiper", {
